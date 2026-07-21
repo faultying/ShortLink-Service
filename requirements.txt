@@ -1,0 +1,14 @@
+fastapi>=0.100.0
+uvicorn>=0.23.0
+sqlalchemy>=2.0.0
+aiomysql>=0.2.0
+pymysql>=1.0.0
+redis>=4.2.0
+python-jose[cryptography]>=3.3.0
+passlib>=1.7.4
+pydantic-settings>=2.0.0
+cachetools>=5.0.0
+slowapi>=0.1.9
+locust>=2.0.0
+celery>=5.3.0
+email-validator>=2.0.0
